@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Developer | Creative Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">DEV<span>.</span>PORTFOLIO</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="reveal">Engineering <span class="highlight">Digital</span> Excellence</h1>
+            <p class="reveal">I build <span id="typing-text"></span></p>
+            <div class="hero-btns reveal">
+                <a href="#projects" class="btn primary">View Projects</a>
+                <a href="#contact" class="btn secondary">Let's Talk</a>
+            </div>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 class="section-title reveal">My Expertise</h2>
+        <div class="service-grid">
+            <div class="service-box reveal">
+                <i class="fas fa-layer-group"></i>
+                <h3>Fullstack Dev</h3>
+                <p>Building robust backends and dynamic frontends that scale seamlessly.</p>
+            </div>
+            <div class="service-box reveal">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Responsive Design</h3>
+                <p>Ensuring your brand looks stunning on every screen size imaginable.</p>
+            </div>
+            <div class="service-box reveal">
+                <i class="fas fa-bolt"></i>
+                <h3>Performance</h3>
+                <p>Lightning-fast load times to keep your bounce rate low and users happy.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title reveal">Selected Work</h2>
+        <div class="project-grid">
+            <div class="project-card reveal">
+                <div class="project-img" style="background: linear-gradient(45deg, #12c2e9, #c471ed);"></div>
+                <div class="project-info">
+                    <h3>FinTech Dashboard</h3>
+                    <p>React & Node.js</p>
+                    <button class="view-btn">View Case Study</button>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-img" style="background: linear-gradient(45deg, #f64f59, #12c2e9);"></div>
+                <div class="project-info">
+                    <h3>E-Shop Mobile</h3>
+                    <p>UI/UX Design</p>
+                    <button class="view-btn">View Case Study</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container reveal">
+            <h2 class="section-title">Ready to Start?</h2>
+            <form id="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="5" placeholder="Project Details" required></textarea>
+                </div>
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
